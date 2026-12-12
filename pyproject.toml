@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-fill-nodes-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI_Fill-Nodes with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "2.32.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-fill-nodes-offline"
+Upstream = "https://github.com/filliptm/ComfyUI_Fill-Nodes.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI_Fill-Nodes (Offline)"
+Icon = ""
