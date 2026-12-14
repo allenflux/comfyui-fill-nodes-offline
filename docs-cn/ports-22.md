@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-21.md)　·　[下一页](ports-23.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `FL_VideoCombine`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL Video Combine"]
-    A["images · IMAGE<br/>render_settings · STRING"] -->|必填| N
-    B["audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["filepath · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video Combine · 接线图](art/node-211.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,15 +38,7 @@ flowchart LR
 
 工作流标识 `FL_VideoCrossfade`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL Video Crossfade"]
-    A["images_a · IMAGE<br/>images_b · IMAGE<br/>crossfade_frames · INT<br/>blend_mode · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video Crossfade · 接线图](art/node-212.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,15 +56,7 @@ flowchart LR
 
 工作流标识 `FL_VideoCut`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL Video Cut Detector"]
-    A["images · IMAGE<br/>output_folder · STRING<br/>fps · INT<br/>threshold · FLOAT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["video_paths · STRING<br/>output_folder · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video Cut Detector · 接线图](art/node-213.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,15 +79,7 @@ flowchart LR
 
 工作流标识 `FL_VideoPicker`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL Video Picker"]
-    A["images · IMAGE<br/>x_slices · INT<br/>y_slices · INT<br/>frame_rate · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["selected_videos · IMAGE<br/>selection_info · STRING<br/>selected_indexes · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video Picker · 接线图](art/node-214.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -132,15 +98,7 @@ flowchart LR
 
 工作流标识 `FL_VideoTrim`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL Video Trim"]
-    A["images · IMAGE<br/>trim_start · INT<br/>trim_end · INT"] -->|必填| N
-    N -->|输出| Z["trimmed_video · IMAGE<br/>start_frames · IMAGE<br/>end_frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video Trim · 接线图](art/node-215.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,17 +115,7 @@ flowchart LR
 
 工作流标识 `FL_AnimatedShapePatterns`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Animated Shape Patterns"]
-    A["pattern_type · COMBO<br/>frame_count · INT<br/>frame_width · INT<br/>frame_height · INT<br/>另有 8 项"] -->|必填| N
-    B["blur_radius · FLOAT<br/>trail_length · FLOAT<br/>size_variation · FLOAT<br/>rotation · FLOAT<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Animated Shape Patterns · 接线图](art/node-216.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -201,17 +149,7 @@ flowchart LR
 
 工作流标识 `FL_FractalKSampler`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Fractal KSampler"]
-    A["model · MODEL<br/>vae · VAE<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>另有 9 项"] -->|必填| N
-    B["latent_image · LATENT"] -->|可选| N
-    N -->|输出| Z["LATENT<br/>VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Fractal KSampler · 接线图](art/node-217.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -238,17 +176,7 @@ flowchart LR
 
 工作流标识 `FL_LTXVMaskedICLoRAGuide`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL LTXV Masked IC-LoRA Guide"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>latent · LATENT<br/>另有 14 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL LTXV Masked IC-LoRA Guide · 接线图](art/node-218.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -281,17 +209,7 @@ flowchart LR
 
 工作流标识 `FL_QwenImageEditStrength`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Qwen Image Edit with Strength"]
-    A["clip · CLIP<br/>prompt · STRING<br/>interpolation_method · COMBO"] -->|必填| N
-    B["vae · VAE<br/>image1 · IMAGE<br/>image1_strength · FLOAT<br/>image2 · IMAGE<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Qwen Image Edit with Strength · 接线图](art/node-219.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -313,17 +231,7 @@ flowchart LR
 
 工作流标识 `FL_TimeLine`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Time Line"]
-    A["model · MODEL<br/>timeline_data · STRING"] -->|必填| N
-    B["ipadapter_preset · COMBO<br/>video_width · INT<br/>video_height · INT<br/>interpolation_mode · COMBO<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Time Line · 接线图](art/node-220.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

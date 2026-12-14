@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-10.md)　·　[下一页](ports-12.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_ImageOverlay`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Overlay"]
-    A["base_image · IMAGE<br/>overlay_image · IMAGE<br/>mask · MASK<br/>x_offset · INT<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Overlay · 接线图](art/node-101.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -56,15 +48,7 @@ flowchart LR
 
 工作流标识 `FL_ImagePicker`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Picker"]
-    A["images · IMAGE<br/>timeout_seconds · INT"] -->|必填| N
-    N -->|输出| Z["selected_images · IMAGE<br/>selection_info · STRING<br/>selected_indexes · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Picker · 接线图](art/node-102.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -80,15 +64,7 @@ flowchart LR
 
 工作流标识 `FL_ImageRandomizer`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Randomizer"]
-    A["mode · COMBO<br/>directory_path · STRING<br/>seed · INT<br/>search_subdirectories · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["image_batch · IMAGE<br/>selected_path · PATH<br/>image_list · IMAGE<br/>filename · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Randomizer · 接线图](art/node-103.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,17 +83,7 @@ flowchart LR
 
 工作流标识 `FL_ImageReplace`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Replace"]
-    A["images · IMAGE<br/>replacement · IMAGE<br/>index · INT<br/>show_preview · BOOLEAN"] -->|必填| N
-    B["masks · MASK<br/>replacement_mask · MASK"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Replace · 接线图](art/node-104.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,15 +104,7 @@ flowchart LR
 
 工作流标识 `FL_ImageSelector`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Selector"]
-    A["images · IMAGE<br/>indices · STRING"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Selector · 接线图](art/node-105.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -160,15 +118,7 @@ flowchart LR
 
 工作流标识 `FL_ImageDimensionDisplay`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Size"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Size · 接线图](art/node-106.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -181,15 +131,7 @@ flowchart LR
 
 工作流标识 `FL_ImageSlicer`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Slicer"]
-    A["image · IMAGE<br/>width_subdivisions · INT<br/>height_subdivisions · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Slicer · 接线图](art/node-107.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -204,15 +146,7 @@ flowchart LR
 
 工作流标识 `FL_ImageToMask`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image To Mask"]
-    A["image · IMAGE<br/>channel · COMBO"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image To Mask · 接线图](art/node-108.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,17 +160,7 @@ flowchart LR
 
 工作流标识 `FL_LoadImage`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Load Image"]
-    A["root_directory · STRING"] -->|必填| N
-    B["selected_file · STRING<br/>image · COMBO<br/>load_settings · STRING<br/>width_override · INT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>file_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Load Image · 接线图](art/node-109.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -255,15 +179,7 @@ flowchart LR
 
 工作流标识 `FL_PaddingRemover`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Padding Remover"]
-    A["image · IMAGE<br/>tolerance · INT<br/>min_content_size · INT<br/>sides_trim · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Padding Remover · 接线图](art/node-110.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

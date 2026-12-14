@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-17.md)　·　[下一页](ports-19.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_ShowText`　·　菜单 `🏵️Fill Nodes/Utility`
 
-```mermaid
-flowchart LR
-    N["FL Show Text"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Show Text · 接线图](art/node-171.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `FL_StringToLoraName`　·　菜单 `🏵️Fill Nodes/Utility`
 
-```mermaid
-flowchart LR
-    N["FL String To Lora Name"]
-    A["lora_name · STRING"] -->|必填| N
-    N -->|输出| Z["lora_name · COMBO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL String To Lora Name · 接线图](art/node-172.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `FL_Switch`　·　菜单 `🏵️Fill Nodes/Utility`
 
-```mermaid
-flowchart LR
-    N["FL Switch"]
-    A["switch · BOOLEAN<br/>on_false · *<br/>on_true · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Switch · 接线图](art/node-173.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,17 +64,7 @@ flowchart LR
 
 工作流标识 `FL_Switch_Big`　·　菜单 `🏵️Fill Nodes/Utility`
 
-```mermaid
-flowchart LR
-    N["FL Switch Big"]
-    A["switch_condition · STRING<br/>case_1 · STRING<br/>case_2 · STRING<br/>case_3 · STRING<br/>另有 3 项"] -->|必填| N
-    B["input_1 · *<br/>input_2 · *<br/>input_3 · *<br/>input_4 · *<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["output · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Switch Big · 接线图](art/node-174.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -122,13 +88,7 @@ flowchart LR
 
 工作流标识 `FL_SystemCheck`　·　菜单 `🏵️Fill Nodes/Utility`
 
-```mermaid
-flowchart LR
-    N["FL System Check"]
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL System Check · 接线图](art/node-175.svg)
 
 可作为工作流执行终点。
 
@@ -138,15 +98,7 @@ flowchart LR
 
 工作流标识 `FL_UnloadAllModels`　·　菜单 `🏵️Fill Nodes/Utility`
 
-```mermaid
-flowchart LR
-    N["FL Unload All Models"]
-    A["value · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Unload All Models · 接线图](art/node-176.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -159,17 +111,7 @@ flowchart LR
 
 工作流标识 `FL_UnloadModel`　·　菜单 `🏵️Fill Nodes/Utility`
 
-```mermaid
-flowchart LR
-    N["FL Unload Model"]
-    A["value · *"] -->|必填| N
-    B["model · *"] -->|可选| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Unload Model · 接线图](art/node-177.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -183,15 +125,7 @@ flowchart LR
 
 工作流标识 `FL_VideoCropMask`　·　菜单 `🏵️Fill Nodes/Utility`
 
-```mermaid
-flowchart LR
-    N["FL Video CropMask"]
-    A["video · IMAGE<br/>mask · IMAGE<br/>output_width · INT<br/>output_height · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["cropped_video · IMAGE<br/>mask · IMAGE<br/>original_video · IMAGE<br/>crop_data · CROP_DATA"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video CropMask · 接线图](art/node-178.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -212,17 +146,7 @@ flowchart LR
 
 工作流标识 `FL_Ascii`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Ascii"]
-    A["image · IMAGE<br/>spacing · INT<br/>font_size · INT<br/>characters · STRING<br/>另有 2 项"] -->|必填| N
-    B["envelope · FL_AUDIO_ENVELOPE<br/>blend_intensity · FLOAT<br/>invert · BOOLEAN<br/>mask · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Ascii · 接线图](art/node-179.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -244,17 +168,7 @@ flowchart LR
 
 工作流标识 `FL_DepthBlur`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Depth Blur"]
-    A["image · IMAGE<br/>depth_map · IMAGE<br/>focal_depth · FLOAT<br/>focal_range · FLOAT<br/>另有 13 项"] -->|必填| N
-    B["protect_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>blur_amount_viz · IMAGE<br/>in_focus_mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Depth Blur · 接线图](art/node-180.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

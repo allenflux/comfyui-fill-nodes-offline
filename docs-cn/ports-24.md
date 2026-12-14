@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-23.md)
 
@@ -17,15 +17,7 @@
 
 工作流标识 `FL_GradGenerator`　·　菜单 `🏵️Fill Nodes/experiments`
 
-```mermaid
-flowchart LR
-    N["FL Grad Generator"]
-    A["width · INT<br/>height · INT<br/>color_mode · COMBO<br/>interpolation · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Grad Generator · 接线图](art/node-231.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `FL_NFTGenerator`　·　菜单 `🏵️Fill Nodes/experiments`
 
-```mermaid
-flowchart LR
-    N["FL NFT Generator"]
-    A["folder_path · STRING<br/>dummy_seed · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL NFT Generator · 接线图](art/node-232.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `FL_VideoRecompose`　·　菜单 `🏵️Fill Nodes/experiments`
 
-```mermaid
-flowchart LR
-    N["FL Video Recompose"]
-    A["original_video · IMAGE<br/>cropped_video · IMAGE<br/>crop_data · CROP_DATA"] -->|必填| N
-    N -->|输出| Z["output_video · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video Recompose · 接线图](art/node-233.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,13 +64,7 @@ flowchart LR
 
 工作流标识 `FL_BulletHellGame`　·　菜单 `🏵️Fill Nodes/games`
 
-```mermaid
-flowchart LR
-    N["FL BulletHell Game"]
-    N --> Z["无数据输出端口"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL BulletHell Game · 接线图](art/node-234.svg)
 
 <a name="node-235"></a>
 
@@ -102,13 +72,7 @@ flowchart LR
 
 工作流标识 `FL_TetrisGame`　·　菜单 `🏵️Fill Nodes/games`
 
-```mermaid
-flowchart LR
-    N["FL Tetris Game"]
-    N --> Z["无数据输出端口"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Tetris Game · 接线图](art/node-235.svg)
 
 <a name="node-236"></a>
 
@@ -116,17 +80,7 @@ flowchart LR
 
 工作流标识 `FL_RandomShapeGenerator`　·　菜单 `🏵️Fill Nodes/utility`
 
-```mermaid
-flowchart LR
-    N["FL Random Shape Generator"]
-    A["width · INT<br/>height · INT<br/>batch_size · INT<br/>num_shapes · INT<br/>另有 8 项"] -->|必填| N
-    B["vae · VAE"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Random Shape Generator · 接线图](art/node-236.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

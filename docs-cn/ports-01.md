@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_KreaReference`　·　菜单 `Fill Nodes/Conditioning`
 
-```mermaid
-flowchart LR
-    N["FL Krea Reference"]
-    A["image · IMAGE<br/>enabled · BOOLEAN<br/>role · COMBO<br/>weight · FLOAT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["reference · FL_KREA_REFERENCE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Krea Reference · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -50,17 +42,7 @@ flowchart LR
 
 工作流标识 `FL_KreaReferenceGuider`　·　菜单 `Fill Nodes/Conditioning`
 
-```mermaid
-flowchart LR
-    N["FL Krea Reference Guider"]
-    A["model · MODEL<br/>clip · CLIP<br/>prompt · STRING<br/>influence · FLOAT"] -->|必填| N
-    B["references · COMFY_AUTOGROW_V3<br/>blend_mode · COMBO<br/>average_amount · FLOAT"] -->|可选| N
-    N -->|输出| Z["GUIDER<br/>MODEL<br/>CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Krea Reference Guider · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -81,15 +63,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerSEG_Krea`　·　菜单 `Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler SEG Krea"]
-    A["model · MODEL<br/>clip · CLIP<br/>regions · SEG_REGIONS<br/>source_image · IMAGE<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>regions · SEG_REGIONS<br/>conditioning · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler SEG Krea · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -110,17 +84,7 @@ flowchart LR
 
 工作流标识 `FL_LayeredParallax`　·　菜单 `Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Layered Parallax"]
-    A["width · INT<br/>height · INT<br/>motion · COMBO<br/>travel_x · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["background · IMAGE<br/>layers · COMFY_AUTOGROW_V3<br/>frames · INT<br/>layer_stack · FL_PARALLAX_STACK<br/>另有 7 项"] -->|可选| N
-    N -->|输出| Z["parallax · IMAGE<br/>locked_composite · IMAGE<br/>depth_preview · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Layered Parallax · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -154,15 +118,7 @@ flowchart LR
 
 工作流标识 `FL_ParallaxDepthSources`　·　菜单 `Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Parallax Depth Sources"]
-    A["layer_stack · FL_PARALLAX_STACK<br/>resolution · INT"] -->|必填| N
-    N -->|输出| Z["depth_analysis_images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Parallax Depth Sources · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -176,17 +132,7 @@ flowchart LR
 
 工作流标识 `FL_ParallaxLayer`　·　菜单 `Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Parallax Layer"]
-    A["images · IMAGE<br/>depth · FLOAT<br/>scale · FLOAT<br/>offset_x · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["layer · FL_PARALLAX_LAYER<br/>matte_check · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Parallax Layer · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -206,15 +152,7 @@ flowchart LR
 
 工作流标识 `FL_ParallaxStackFromBatch`　·　菜单 `Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Parallax Stack From RGBA Batch"]
-    A["images · IMAGE<br/>near_depth · FLOAT<br/>far_depth · FLOAT"] -->|必填| N
-    N -->|输出| Z["layer_stack · FL_PARALLAX_STACK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Parallax Stack From RGBA Batch · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -229,17 +167,7 @@ flowchart LR
 
 工作流标识 `FL_PosterLayerPlanner`　·　菜单 `Fill Nodes/VFX/Poster`
 
-```mermaid
-flowchart LR
-    N["FL Image Layer Planner"]
-    A["image · IMAGE<br/>mode · COMBO<br/>maximum_layers · INT<br/>grouping · COMBO<br/>另有 1 项"] -->|必填| N
-    B["vision_clip · CLIP<br/>artwork_type · COMBO"] -->|可选| N
-    N -->|输出| Z["plan · FL_POSTER_LAYER_PLAN<br/>plan_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Layer Planner · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -259,15 +187,7 @@ flowchart LR
 
 工作流标识 `FL_PosterLayers`　·　菜单 `Fill Nodes/VFX/Poster`
 
-```mermaid
-flowchart LR
-    N["FL Poster Layers"]
-    A["plan · FL_POSTER_LAYER_PLAN<br/>model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["layer_stack · FL_PARALLAX_STACK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Poster Layers · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -290,15 +210,7 @@ flowchart LR
 
 工作流标识 `FL_PosterLayerAsset`　·　菜单 `Fill Nodes/VFX/Poster/Internal`
 
-```mermaid
-flowchart LR
-    N["FL_PosterLayerAsset"]
-    A["image · IMAGE<br/>layer_id · STRING"] -->|必填| N
-    N -->|输出| Z["FL_POSTER_LAYER_ASSET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL_PosterLayerAsset · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

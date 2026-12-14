@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-13.md)　·　[下一页](ports-15.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `FL_KSamplerXYZPlot`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler XYZ Plot"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>seed · INT<br/>另有 13 项"] -->|必填| N
-    B["latent_image · LATENT<br/>vae · VAE<br/>image · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler XYZ Plot · 接线图](art/node-131.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -63,15 +53,7 @@ flowchart LR
 
 工作流标识 `FL_SamplerStrings`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL Sampler String XYZ"]
-    A["euler · BOOLEAN<br/>euler_cfg_pp · BOOLEAN<br/>euler_ancestral · BOOLEAN<br/>euler_ancestral_cfg_pp · BOOLEAN<br/>另有 41 项"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Sampler String XYZ · 接线图](art/node-132.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -128,15 +110,7 @@ flowchart LR
 
 工作流标识 `FL_SchedulerStrings`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL Scheduler String XYZ"]
-    A["simple · BOOLEAN<br/>sgm_uniform · BOOLEAN<br/>karras · BOOLEAN<br/>exponential · BOOLEAN<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Scheduler String XYZ · 接线图](art/node-133.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,15 +131,7 @@ flowchart LR
 
 工作流标识 `FL_NodeLoader`　·　菜单 `🏵️Fill Nodes/Loaders`
 
-```mermaid
-flowchart LR
-    N["FL Node Loader"]
-    A["trigger · TRIGGER"] -->|必填| N
-    N -->|输出| Z["TRIGGER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Node Loader · 接线图](art/node-134.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -178,15 +144,7 @@ flowchart LR
 
 工作流标识 `FL_NodePackLoader`　·　菜单 `🏵️Fill Nodes/Loaders`
 
-```mermaid
-flowchart LR
-    N["FL Node Pack Loader"]
-    A["trigger · TRIGGER"] -->|必填| N
-    N -->|输出| Z["TRIGGER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Node Pack Loader · 接线图](art/node-135.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -199,15 +157,7 @@ flowchart LR
 
 工作流标识 `FL_UpscaleModel`　·　菜单 `🏵️Fill Nodes/Loaders`
 
-```mermaid
-flowchart LR
-    N["FL Upscale Model"]
-    A["upscale_model · UPSCALE_MODEL<br/>image · IMAGE<br/>downscale_by · FLOAT<br/>rescale_method · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Upscale Model · 接线图](art/node-136.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -225,15 +175,7 @@ flowchart LR
 
 工作流标识 `FL_ModelDifferenceLoraSave`　·　菜单 `🏵️Fill Nodes/Model`
 
-```mermaid
-flowchart LR
-    N["FL Model Difference to LoRA"]
-    A["finetuned_model · MODEL<br/>base_model · MODEL<br/>filename_prefix · STRING<br/>rank · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["lora_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Model Difference to LoRA · 接线图](art/node-137.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -252,15 +194,7 @@ flowchart LR
 
 工作流标识 `FL_BulkPDFLoader`　·　菜单 `🏵️Fill Nodes/PDF`
 
-```mermaid
-flowchart LR
-    N["FL Bulk PDF Loader"]
-    A["directory_path · STRING"] -->|必填| N
-    N -->|输出| Z["pdfs · PDF"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Bulk PDF Loader · 接线图](art/node-138.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -275,15 +209,7 @@ flowchart LR
 
 工作流标识 `FL_ImagesToPDF`　·　菜单 `🏵️Fill Nodes/PDF`
 
-```mermaid
-flowchart LR
-    N["FL Images To PDF"]
-    A["images · IMAGE<br/>dpi · INT<br/>page_size · COMBO"] -->|必填| N
-    N -->|输出| Z["PDF"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Images To PDF · 接线图](art/node-139.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -298,17 +224,7 @@ flowchart LR
 
 工作流标识 `FL_PDFEncryptor`　·　菜单 `🏵️Fill Nodes/PDF`
 
-```mermaid
-flowchart LR
-    N["FL PDF Encryptor"]
-    A["pdf · PDF<br/>user_password · STRING<br/>owner_password · STRING<br/>encryption_level · COMBO"] -->|必填| N
-    B["allow_printing · BOOLEAN<br/>allow_commenting · BOOLEAN<br/>allow_copying · BOOLEAN<br/>allow_content_extraction · BOOLEAN<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["PDF"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL PDF Encryptor · 接线图](art/node-140.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

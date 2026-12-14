@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_PosterLayerStack`　·　菜单 `Fill Nodes/VFX/Poster/Internal`
 
-```mermaid
-flowchart LR
-    N["FL_PosterLayerStack"]
-    A["layout · STRING<br/>plan_key · STRING<br/>assets · COMFY_AUTOGROW_V3"] -->|必填| N
-    N -->|输出| Z["FL_PARALLAX_STACK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL_PosterLayerStack · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,17 +36,7 @@ flowchart LR
 
 工作流标识 `FL_PathAnimator`　·　菜单 `🎨 FL Path Animator`
 
-```mermaid
-flowchart LR
-    N["FL Path Animator"]
-    A["frame_width · INT<br/>frame_height · INT<br/>frame_count · INT<br/>shape · COMBO<br/>另有 3 项"] -->|必填| N
-    B["blur_radius · FLOAT<br/>trail_length · FLOAT<br/>rotation_speed · FLOAT<br/>border_width · INT<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>coordinates · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Path Animator · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -83,17 +65,7 @@ flowchart LR
 
 工作流标识 `FL_Fal_Gemini_ImageEdit`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Fal Gemini Image Edit"]
-    A["api_key · STRING<br/>prompt · STRING<br/>num_images · INT<br/>aspect_ratio · COMBO<br/>另有 5 项"] -->|必填| N
-    B["image_1 · IMAGE<br/>image_2 · IMAGE<br/>image_3 · IMAGE<br/>image_4 · IMAGE<br/>另有 7 项"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>image_urls · STRING<br/>description · STRING<br/>status_msg · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Fal Gemini Image Edit · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -128,17 +100,7 @@ flowchart LR
 
 工作流标识 `FL_Fal_GPTImage2_Edit`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Fal GPT-Image-2 Edit"]
-    A["api_key · STRING<br/>image_count · INT<br/>prompt · STRING<br/>image_size · COMBO<br/>另有 7 项"] -->|必填| N
-    B["mask · IMAGE<br/>sync_mode · BOOLEAN<br/>retry_indefinitely · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>image_urls · STRING<br/>status_msg · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Fal GPT-Image-2 Edit · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -166,17 +128,7 @@ flowchart LR
 
 工作流标识 `FL_Fal_Kling_AIAvatar`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Fal Kling AI Avatar"]
-    A["api_key · STRING<br/>image · IMAGE<br/>audio · AUDIO<br/>seed · INT<br/>另有 1 项"] -->|必填| N
-    B["prompt · STRING"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE<br/>audio · AUDIO<br/>video_url · STRING<br/>status_msg · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Fal Kling AI Avatar · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -197,17 +149,7 @@ flowchart LR
 
 工作流标识 `FL_Fal_Kontext`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Fal Kontext API"]
-    A["inputcount · INT<br/>api_key · STRING<br/>seed · INT<br/>max_retries · INT<br/>另有 6 项"] -->|必填| N
-    B["image_1 · IMAGE<br/>retry_indefinitely · BOOLEAN<br/>sync_mode · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>image_urls · STRING<br/>status_msg · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Fal Kontext API · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -234,17 +176,7 @@ flowchart LR
 
 工作流标识 `FL_Fal_Pixverse`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Fal Pixverse API"]
-    A["api_key · STRING<br/>prompt · STRING<br/>aspect_ratio · COMBO<br/>resolution · COMBO<br/>另有 4 项"] -->|必填| N
-    B["image · IMAGE<br/>negative_prompt · STRING<br/>style · COMBO<br/>camera_movement · COMBO"] -->|可选| N
-    N -->|输出| Z["frames_1 · IMAGE<br/>frames_2 · IMAGE<br/>frames_3 · IMAGE<br/>frames_4 · IMAGE<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Fal Pixverse API · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -274,17 +206,7 @@ flowchart LR
 
 工作流标识 `FL_Fal_Pixverse_LipSync`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Fal Pixverse LipSync"]
-    A["api_key · STRING<br/>frames · IMAGE<br/>mode · COMBO<br/>seed · INT<br/>另有 1 项"] -->|必填| N
-    B["audio · AUDIO<br/>text · STRING<br/>voice_id · COMBO"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE<br/>audio · AUDIO<br/>video_url · STRING<br/>status_msg · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Fal Pixverse LipSync · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -307,17 +229,7 @@ flowchart LR
 
 工作流标识 `FL_Fal_Pixverse_Transition`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Fal Pixverse Transition"]
-    A["api_key · STRING<br/>prompt · STRING<br/>aspect_ratio · COMBO<br/>resolution · COMBO<br/>另有 4 项"] -->|必填| N
-    B["first_image · IMAGE<br/>last_image · IMAGE<br/>negative_prompt · STRING<br/>style · COMBO"] -->|可选| N
-    N -->|输出| Z["frames_1 · IMAGE<br/>frames_2 · IMAGE<br/>frames_3 · IMAGE<br/>frames_4 · IMAGE<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Fal Pixverse Transition · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -347,17 +259,7 @@ flowchart LR
 
 工作流标识 `FL_Fal_Seedance2_ReferenceToVideo`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Fal Seedance 2.0 Reference to Video"]
-    A["prompt · STRING<br/>reference_images · COMFY_AUTOGROW_V3<br/>reference_videos · COMFY_AUTOGROW_V3<br/>reference_audios · COMFY_AUTOGROW_V3<br/>另有 5 项"] -->|必填| N
-    B["end_user_id · STRING<br/>fal_api_key · STRING"] -->|可选| N
-    N -->|输出| Z["video · VIDEO<br/>video_url · STRING<br/>seed · INT<br/>request_id · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Fal Seedance 2.0 Reference to Video · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

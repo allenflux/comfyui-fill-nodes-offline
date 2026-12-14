@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-11.md)　·　[下一页](ports-13.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_RegionPNGOverlay`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Region PNG Overlay"]
-    A["image · IMAGE<br/>seed · INT<br/>rotation_min · FLOAT<br/>rotation_max · FLOAT<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Region PNG Overlay · 接线图](art/node-111.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -54,15 +46,7 @@ flowchart LR
 
 工作流标识 `FL_ReplaceColor`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Replace Color"]
-    A["image · IMAGE<br/>source_color · STRING<br/>target_color · STRING<br/>tolerance · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Replace Color · 接线图](art/node-112.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -80,15 +64,7 @@ flowchart LR
 
 工作流标识 `FL_SaveAndDisplayImage`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Save And Display Image"]
-    A["images · IMAGE<br/>filename_prefix · STRING"] -->|必填| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Save And Display Image · 接线图](art/node-113.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -104,17 +80,7 @@ flowchart LR
 
 工作流标识 `FL_SaveImages`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Save Images"]
-    A["images · IMAGE<br/>base_directory · STRING<br/>folder_structure · STRING<br/>file_name_template · STRING<br/>另有 2 项"] -->|必填| N
-    B["metadata · STRING"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Save Images · 接线图](art/node-114.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -135,15 +101,7 @@ flowchart LR
 
 工作流标识 `FL_SaveRGBAAnimatedWebP`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Save RGBA Animated WebP"]
-    A["images_rgb · IMAGE<br/>images_alpha · IMAGE<br/>filename_prefix · STRING<br/>fps · FLOAT<br/>另有 3 项"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Save RGBA Animated WebP · 接线图](art/node-115.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -163,17 +121,7 @@ flowchart LR
 
 工作流标识 `FL_SaveWebM`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Save WebM"]
-    A["images · IMAGE<br/>directory · STRING<br/>filename_prefix · STRING<br/>fps · INT<br/>另有 3 项"] -->|必填| N
-    B["metadata_comment · STRING"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Save WebM · 接线图](art/node-116.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -195,15 +143,7 @@ flowchart LR
 
 工作流标识 `FL_SaveWebPImage(SaveImage)`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Save WebP Image"]
-    A["images · IMAGE<br/>filename_prefix · STRING<br/>quality · INT"] -->|必填| N
-    N -->|输出| Z["images · IMAGE<br/>STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Save WebP Image · 接线图](art/node-117.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,15 +161,7 @@ flowchart LR
 
 工作流标识 `FL_KartelJobInput`　·　菜单 `🏵️Fill Nodes/Kartel`
 
-```mermaid
-flowchart LR
-    N["FL Kartel Job Input"]
-    A["job_id · STRING<br/>user_id · STRING<br/>user_email · STRING<br/>app_name · STRING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["job_id · STRING<br/>user_id · STRING<br/>user_email · STRING<br/>app_name · STRING<br/>另有 21 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Kartel Job Input · 接线图](art/node-118.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -271,17 +203,7 @@ flowchart LR
 
 工作流标识 `FL_KartelJobOutput`　·　菜单 `🏵️Fill Nodes/Kartel`
 
-```mermaid
-flowchart LR
-    N["FL Kartel Job Output"]
-    A["images · IMAGE<br/>job_id · STRING<br/>callback_url · STRING"] -->|必填| N
-    B["user_id · STRING<br/>user_email · STRING<br/>app_name · STRING"] -->|可选| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Kartel Job Output · 接线图](art/node-119.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -300,17 +222,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerContextWindow`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL Context Window KSampler"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent_image · LATENT<br/>另有 18 项"] -->|必填| N
-    B["vae · VAE<br/>image · IMAGE"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Context Window KSampler · 接线图](art/node-120.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

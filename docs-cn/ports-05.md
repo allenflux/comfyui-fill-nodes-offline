@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)　·　[下一页](ports-06.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_Audio_Crop`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Crop"]
-    A["audio · AUDIO<br/>start_time · STRING<br/>end_time · STRING"] -->|必填| N
-    N -->|输出| Z["audio · AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Crop · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,17 +36,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Drum_Detector`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Drum Detector"]
-    A["audio · AUDIO"] -->|必填| N
-    B["kick_sensitivity · FLOAT<br/>snare_sensitivity · FLOAT<br/>hihat_sensitivity · FLOAT<br/>detection_mode · COMBO"] -->|可选| N
-    N -->|输出| Z["drum_times_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Drum Detector · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -71,15 +53,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Envelope_Prompt`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Envelope Prompt"]
-    A["envelope · FL_AUDIO_ENVELOPE<br/>reactive_prompt · STRING<br/>threshold · FLOAT<br/>response_gamma · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["prompt_envelope · FL_PROMPT_ENVELOPE<br/>preview · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Envelope Prompt · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -99,17 +73,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Envelope_Visualizer`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Envelope Visualizer"]
-    A["envelope · FL_AUDIO_ENVELOPE"] -->|必填| N
-    B["width · INT<br/>height · INT<br/>intensity · FLOAT<br/>invert · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Envelope Visualizer · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -126,15 +90,7 @@ flowchart LR
 
 工作流标识 `FL_AudioFrameCalculator`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Frame Calculator"]
-    A["audio · AUDIO<br/>fps · FLOAT"] -->|必填| N
-    N -->|输出| Z["frame_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Frame Calculator · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -148,17 +104,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Music_Video_Sequencer`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Music Video Sequencer"]
-    A["audio · AUDIO<br/>beat_positions · STRING<br/>pattern_A · STRING"] -->|必填| N
-    B["pattern_B · STRING<br/>pattern_C · STRING<br/>pattern_D · STRING<br/>pattern_sequence · STRING<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["sequence_json · STRING<br/>total_shots · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Music Video Sequencer · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -181,17 +127,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Reactive_Brightness`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Reactive Brightness"]
-    A["frames · IMAGE<br/>envelope · FL_AUDIO_ENVELOPE"] -->|必填| N
-    B["mask · IMAGE<br/>base_brightness · FLOAT<br/>brightness_intensity · FLOAT<br/>invert · BOOLEAN<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Reactive Brightness · 接线图](art/node-047.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -210,17 +146,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Reactive_Edge_Glow`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Reactive Edge Glow"]
-    A["frames · IMAGE<br/>envelope · FL_AUDIO_ENVELOPE"] -->|必填| N
-    B["edge_frames · IMAGE<br/>edge_threshold · FLOAT<br/>glow_intensity · FLOAT<br/>envelope_intensity · FLOAT<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Reactive Edge Glow · 接线图](art/node-048.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -240,17 +166,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Reactive_Envelope`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Reactive Envelope"]
-    A["drum_times_json · STRING<br/>fps · INT"] -->|必填| N
-    B["kick_attack_frames · INT<br/>kick_decay_frames · INT<br/>kick_sustain_level · FLOAT<br/>kick_release_frames · INT<br/>另有 8 项"] -->|可选| N
-    N -->|输出| Z["kick_envelope · FL_AUDIO_ENVELOPE<br/>snare_envelope · FL_AUDIO_ENVELOPE<br/>hihat_envelope · FL_AUDIO_ENVELOPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Reactive Envelope · 接线图](art/node-049.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -278,17 +194,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Reactive_Saturation`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Reactive Saturation"]
-    A["frames · IMAGE<br/>envelope · FL_AUDIO_ENVELOPE"] -->|必填| N
-    B["mask · IMAGE<br/>base_saturation · FLOAT<br/>saturation_intensity · FLOAT<br/>invert · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Reactive Saturation · 接线图](art/node-050.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

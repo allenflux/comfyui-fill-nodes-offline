@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `FL_RunwayAct2`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Runway Act2"]
-    A["api_key · STRING<br/>character_type · COMBO<br/>ratio · COMBO<br/>runway_api_version · STRING"] -->|必填| N
-    B["character_video · IMAGE<br/>character_image · IMAGE<br/>reference_video · IMAGE<br/>body_control · BOOLEAN<br/>另有 7 项"] -->|可选| N
-    N -->|输出| Z["video_frames · IMAGE<br/>status_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Runway Act2 · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -59,17 +49,7 @@ flowchart LR
 
 工作流标识 `FL_RunwayImageAPI`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Runway Image API"]
-    A["api_key · STRING<br/>prompt · STRING<br/>ratio · COMBO<br/>runway_api_version · STRING"] -->|必填| N
-    B["image1 · IMAGE<br/>image2 · IMAGE<br/>image3 · IMAGE<br/>tag1 · STRING<br/>另有 8 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>status_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Runway Image API · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -98,17 +78,7 @@ flowchart LR
 
 工作流标识 `FL_VertexGemini25FlashImage`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Vertex Gemini 2.5 Flash Image"]
-    A["prompt · STRING<br/>service_account_json · STRING<br/>batch_count · INT<br/>temperature · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["reference_image_1 · IMAGE<br/>reference_image_2 · IMAGE<br/>reference_image_3 · IMAGE"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>API_Response · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Vertex Gemini 2.5 Flash Image · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -129,17 +99,7 @@ flowchart LR
 
 工作流标识 `FL_Veo3VideoGen`　·　菜单 `🏵️Fill Nodes/AI`
 
-```mermaid
-flowchart LR
-    N["FL Vertex Veo3"]
-    A["prompt · STRING<br/>service_account_json · STRING<br/>model · COMBO<br/>aspect_ratio · COMBO<br/>另有 4 项"] -->|必填| N
-    B["negative_prompt · STRING<br/>seed · INT<br/>reference_image · IMAGE<br/>enable_person_generation · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE<br/>video_path · STRING<br/>API_Response · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Vertex Veo3 · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -165,17 +125,7 @@ flowchart LR
 
 工作流标识 `FL_API_Base64_ImageLoader`　·　菜单 `🏵️Fill Nodes/API Tools`
 
-```mermaid
-flowchart LR
-    N["FL API Base64 Image Loader"]
-    A["base64_string · STRING<br/>job_id · STRING<br/>user_id · STRING<br/>category · STRING"] -->|必填| N
-    B["resize_width · INT<br/>resize_height · INT<br/>maintain_aspect_ratio · BOOLEAN<br/>auto_clean_base64 · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>width · INT<br/>height · INT<br/>job_id · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL API Base64 Image Loader · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,15 +150,7 @@ flowchart LR
 
 工作流标识 `FL_API_ImageSaver`　·　菜单 `🏵️Fill Nodes/API Tools`
 
-```mermaid
-flowchart LR
-    N["FL API Image Saver"]
-    A["image · IMAGE<br/>job_id · STRING<br/>user_id · STRING<br/>category · STRING<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["saved_path · STRING<br/>job_id · STRING<br/>user_id · STRING<br/>category · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL API Image Saver · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -232,15 +174,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Beat_Prompt_Envelope`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Beat Prompt Envelope"]
-    A["beat_positions · STRING<br/>reactive_prompt · STRING<br/>beat_stride · INT<br/>beat_phase · INT<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["prompt_envelope · FL_PROMPT_ENVELOPE<br/>envelope · FL_AUDIO_ENVELOPE<br/>preview · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Beat Prompt Envelope · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -265,17 +199,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Beat_Prompt_Schedule`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Beat Prompt Schedule"]
-    A["timeline · STRING<br/>default_fade_in · FLOAT<br/>default_fade_out · FLOAT<br/>curve · COMBO<br/>另有 11 项"] -->|必填| N
-    B["beat_positions · STRING<br/>audio_file · COMBO<br/>reference_schedule · STRING"] -->|可选| N
-    N -->|输出| Z["prompt_schedule · FL_PROMPT_SCHEDULE<br/>total_frames · INT<br/>audio · AUDIO<br/>BPM · FLOAT<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Beat Prompt Schedule · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -312,17 +236,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Beat_Visualizer`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Beat Visualizer"]
-    A["sequence_json · STRING"] -->|必填| N
-    B["images · IMAGE<br/>use_black_white · BOOLEAN<br/>width · INT<br/>height · INT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Beat Visualizer · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -340,17 +254,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_BPM_Analyzer`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio BPM Analyzer"]
-    A["audio · AUDIO"] -->|必填| N
-    B["half_time · BOOLEAN<br/>beat_offset_ms · INT"] -->|可选| N
-    N -->|输出| Z["audio · AUDIO<br/>bpm · FLOAT<br/>beat_positions · STRING<br/>visualization · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio BPM Analyzer · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

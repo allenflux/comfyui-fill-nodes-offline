@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-06.md)　·　[下一页](ports-08.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_ImageCaptionLayoutPDF`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Image Caption Layout PDF"]
-    A["image_directory · STRING<br/>images_per_row · INT<br/>display_size · INT<br/>caption_height · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["STRING<br/>IMAGE<br/>PDF"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Caption Layout PDF · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -54,15 +46,7 @@ flowchart LR
 
 工作流标识 `FL_ImageCaptionSaver`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Image Caption Saver"]
-    A["images · IMAGE<br/>folder_name · STRING<br/>caption_text · STRING<br/>overwrite · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Caption Saver · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -80,15 +64,7 @@ flowchart LR
 
 工作流标识 `FL_LoadCSV`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Load CSV"]
-    A["csv_path · STRING"] -->|必填| N
-    N -->|输出| Z["csv_data · CSV<br/>row_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Load CSV · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -102,15 +78,7 @@ flowchart LR
 
 工作流标识 `FL_MirrorAndAppendCaptions`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Mirror And Append Captions"]
-    A["image_directory · STRING<br/>caption_extension · COMBO<br/>additional_text · STRING<br/>text_position · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["directory · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Mirror And Append Captions · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -129,15 +97,7 @@ flowchart LR
 
 工作流标识 `FL_OllamaCaptioner`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Ollama Captioner by Cosmic"]
-    A["images · IMAGE<br/>folder_name · STRING<br/>use_llm · BOOLEAN<br/>url · STRING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Ollama Captioner by Cosmic · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,15 +117,7 @@ flowchart LR
 
 工作流标识 `FL_SaveCSV`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Save CSV"]
-    A["csv_data · CSV<br/>output_directory · STRING<br/>filename · STRING"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Save CSV · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -181,15 +133,7 @@ flowchart LR
 
 工作流标识 `FL_VideoCaptionSaver`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Video Caption Saver"]
-    A["images · IMAGE<br/>folder_name · STRING<br/>caption_text · STRING<br/>video_name · STRING<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video Caption Saver · 接线图](art/node-067.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -211,15 +155,7 @@ flowchart LR
 
 工作流标识 `FL_WordFrequencyGraph`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Word Frequency Graph"]
-    A["directory_path · STRING<br/>title_name · STRING<br/>max_words · INT<br/>min_word_length · INT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Word Frequency Graph · 接线图](art/node-068.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -239,17 +175,7 @@ flowchart LR
 
 工作流标识 `FL_SendToDiscordWebhook`　·　菜单 `🏵️Fill Nodes/Discord`
 
-```mermaid
-flowchart LR
-    N["FL Kytra Discord Webhook"]
-    A["images · IMAGE<br/>webhook_url · STRING<br/>frame_rate · INT<br/>save_locally · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    B["user_id_to_tag · STRING"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Kytra Discord Webhook · 接线图](art/node-069.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -270,15 +196,7 @@ flowchart LR
 
 工作流标识 `FL_ZipDirectory`　·　菜单 `🏵️Fill Nodes/File Operations`
 
-```mermaid
-flowchart LR
-    N["FL Zip Directory"]
-    A["directory_path · STRING<br/>zip_filename · STRING"] -->|必填| N
-    N -->|输出| Z["ZIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Zip Directory · 接线图](art/node-070.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

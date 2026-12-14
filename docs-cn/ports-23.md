@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-22.md)　·　[下一页](ports-24.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `FL_WanFirstLastFrameToVideo`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Wan First Frame Last Frame"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>width · INT<br/>另有 7 项"] -->|必填| N
-    B["clip_vision_start_image · CLIP_VISION_OUTPUT<br/>clip_vision_end_image · CLIP_VISION_OUTPUT<br/>start_image · IMAGE<br/>end_image · IMAGE<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Wan First Frame Last Frame · 接线图](art/node-221.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -64,17 +54,7 @@ flowchart LR
 
 工作流标识 `FL_WanVaceToVideoMultiRef`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Wan Vace To Video Multi Reference"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>width · INT<br/>另有 5 项"] -->|必填| N
-    B["control_video · IMAGE<br/>control_masks · MASK<br/>reference_video · IMAGE"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT<br/>trim_latent · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Wan Vace To Video Multi Reference · 接线图](art/node-222.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -101,15 +81,7 @@ flowchart LR
 
 工作流标识 `FL_WanVideoBlender`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Wan Video Blender"]
-    A["overlap_frames · INT<br/>video_1 · IMAGE<br/>video_2 · IMAGE"] -->|必填| N
-    N -->|输出| Z["blended_video_frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Wan Video Blender · 接线图](art/node-223.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -124,15 +96,7 @@ flowchart LR
 
 工作流标识 `FL_WanVideoBlender3Way`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Wan Video Blender 3-Way"]
-    A["overlap_frames · INT<br/>video_1 · IMAGE<br/>video_2 · IMAGE<br/>video_3 · IMAGE"] -->|必填| N
-    N -->|输出| Z["blended_video_frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Wan Video Blender 3-Way · 接线图](art/node-224.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -148,15 +112,7 @@ flowchart LR
 
 工作流标识 `FL_WanVideoContinuationBlender`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Wan Video Continuation Blender"]
-    A["overlap_frames · INT<br/>video_1 · IMAGE<br/>continuation_video · IMAGE<br/>video_2 · IMAGE"] -->|必填| N
-    N -->|输出| Z["blended_video_frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Wan Video Continuation Blender · 接线图](art/node-225.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -172,17 +128,7 @@ flowchart LR
 
 工作流标识 `FL_WanVideoContinue`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Wan Video Continue"]
-    A["input_video_frames · IMAGE<br/>total_output_frames · INT<br/>overlap_frames · INT<br/>empty_frame_fill_level · FLOAT"] -->|必填| N
-    B["end_video_frames · IMAGE<br/>control_images · IMAGE<br/>inpaint_mask · MASK<br/>how_to_use_control_images · COMBO<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["continuation_video_frames · IMAGE<br/>continuation_frame_masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Wan Video Continue · 接线图](art/node-226.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -204,17 +150,7 @@ flowchart LR
 
 工作流标识 `FL_WF_Agent`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Workflow Agent"]
-    A["event · COMBO<br/>code_prompt · STRING<br/>api_key · STRING<br/>javascript · STRING"] -->|必填| N
-    B["scan_nodes · BOOLEAN"] -->|可选| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Workflow Agent · 接线图](art/node-227.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -232,17 +168,7 @@ flowchart LR
 
 工作流标识 `FL_ZImageControlNetPatch`　·　菜单 `🏵️Fill Nodes/WIP`
 
-```mermaid
-flowchart LR
-    N["FL Z-Image ControlNet Patch Loader"]
-    A["name · COMBO<br/>auto_config · BOOLEAN"] -->|必填| N
-    B["n_control_layers · INT<br/>additional_in_dim · INT<br/>refiner_control · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["MODEL_PATCH"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Z-Image ControlNet Patch Loader · 接线图](art/node-228.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -259,15 +185,7 @@ flowchart LR
 
 工作流标识 `FL_BatchAlign`　·　菜单 `🏵️Fill Nodes/experiments`
 
-```mermaid
-flowchart LR
-    N["FL Batch Align"]
-    A["model · MODEL<br/>share_norm · COMBO<br/>share_attn · COMBO<br/>scale · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Batch Align · 接线图](art/node-229.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -283,15 +201,7 @@ flowchart LR
 
 工作流标识 `FL_ColorPicker`　·　菜单 `🏵️Fill Nodes/experiments`
 
-```mermaid
-flowchart LR
-    N["FL Color Picker"]
-    A["selected_color · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Color Picker · 接线图](art/node-230.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

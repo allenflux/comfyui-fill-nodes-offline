@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-08.md)　·　[下一页](ports-10.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `FL_HF_Character`　·　菜单 `🏵️Fill Nodes/Hugging Face`
 
-```mermaid
-flowchart LR
-    N["FL HF Character"]
-    A["api_key · STRING<br/>owner · STRING<br/>repo_name · STRING<br/>studio_name · STRING<br/>另有 4 项"] -->|必填| N
-    B["lora_file · STRING<br/>dataset_zip · ZIP<br/>caption_layout · IMAGE<br/>caption_PDF_layout · PDF<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL HF Character · 接线图](art/node-081.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -56,15 +46,7 @@ flowchart LR
 
 工作流标识 `FL_HFDatasetDownloader`　·　菜单 `🏵️Fill Nodes/Hugging Face`
 
-```mermaid
-flowchart LR
-    N["FL HF Dataset Downloader"]
-    A["repo_id · STRING<br/>repo_type · COMBO<br/>local_dir · STRING<br/>max_workers · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["download_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL HF Dataset Downloader · 接线图](art/node-082.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -81,17 +63,7 @@ flowchart LR
 
 工作流标识 `FL_HF_UploaderAbsolute`　·　菜单 `🏵️Fill Nodes/Hugging Face`
 
-```mermaid
-flowchart LR
-    N["FL HF Uploader Absolute"]
-    A["owner · STRING<br/>repo_name · STRING<br/>upload_path · STRING<br/>create_new_repo · COMBO<br/>另有 1 项"] -->|必填| N
-    B["lora_file · STRING<br/>dataset_zip · ZIP<br/>caption_layout · IMAGE<br/>caption_PDF_layout · PDF<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL HF Uploader Absolute · 接线图](art/node-083.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -113,17 +85,7 @@ flowchart LR
 
 工作流标识 `FL_HFHubModelUploader`　·　菜单 `🏵️Fill Nodes/Hugging Face`
 
-```mermaid
-flowchart LR
-    N["FL HFHub Model Uploader"]
-    A["api_key · STRING<br/>owner · STRING<br/>repo_name · STRING<br/>readme_content · STRING<br/>另有 3 项"] -->|必填| N
-    B["image · IMAGE<br/>model_card_header · IMAGE<br/>zip_file · ZIP<br/>zip_filename · STRING<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL HFHub Model Uploader · 接线图](art/node-084.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -149,15 +111,7 @@ flowchart LR
 
 工作流标识 `FL_AnimeLineExtractor`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Anime Line Extractor"]
-    A["image · IMAGE<br/>line_threshold · FLOAT<br/>line_width · INT<br/>detail_level · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Anime Line Extractor · 接线图](art/node-085.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -175,15 +129,7 @@ flowchart LR
 
 工作流标识 `FL_ApplyMask`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Apply Mask"]
-    A["image · IMAGE<br/>mask · MASK<br/>crop_to_mask · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Apply Mask · 接线图](art/node-086.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -198,17 +144,7 @@ flowchart LR
 
 工作流标识 `FL_BlackFrameReject`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Black Frame Reject"]
-    A["images · IMAGE<br/>threshold · FLOAT<br/>black_level · FLOAT"] -->|必填| N
-    B["channels · COMBO<br/>invert · BOOLEAN<br/>show_progress · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["filtered_images · IMAGE<br/>kept_count · INT<br/>rejected_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Black Frame Reject · 接线图](art/node-087.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -228,17 +164,7 @@ flowchart LR
 
 工作流标识 `FL_CoTracker`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL CoTracker"]
-    A["images · IMAGE<br/>tracking_points · STRING<br/>grid_size · INT<br/>max_num_of_points · INT"] -->|必填| N
-    B["tracking_mask · MASK<br/>confidence_threshold · FLOAT<br/>min_distance · INT<br/>force_offload · BOOLEAN<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["tracking_results · STRING<br/>image_with_results · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL CoTracker · 接线图](art/node-088.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -260,17 +186,7 @@ flowchart LR
 
 工作流标识 `FL_CreateShapeImageOnPath`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Create Shape Image On Path"]
-    A["shape · COMBO<br/>coordinates · STRING<br/>frame_width · INT<br/>frame_height · INT<br/>另有 6 项"] -->|必填| N
-    B["size_multiplier · FLOAT<br/>trailing · FLOAT<br/>border_width · INT<br/>border_color · STRING"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Create Shape Image On Path · 接线图](art/node-089.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -297,15 +213,7 @@ flowchart LR
 
 工作流标识 `FL_ImageAddNoise`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Add Noise"]
-    A["image · IMAGE<br/>seed · INT<br/>strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Add Noise · 接线图](art/node-090.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-09.md)　·　[下一页](ports-11.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_ImageAddToBatch`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Add To Batch"]
-    A["images1 · IMAGE<br/>images2 · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Add To Batch · 接线图](art/node-091.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `FL_ImageAdjuster`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Adjuster"]
-    A["image · IMAGE<br/>hue · FLOAT<br/>saturation · FLOAT<br/>brightness · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Adjuster · 接线图](art/node-092.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -71,15 +55,7 @@ flowchart LR
 
 工作流标识 `FL_ImageAspectCropper`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Aspect Cropper"]
-    A["images · IMAGE<br/>aspect_ratio_w · INT<br/>aspect_ratio_h · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Aspect Cropper · 接线图](art/node-093.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -94,15 +70,7 @@ flowchart LR
 
 工作流标识 `FL_ImageBatch`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Batch"]
-    A["inputcount · INT<br/>image_1 · IMAGE<br/>image_2 · IMAGE"] -->|必填| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Batch · 接线图](art/node-094.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -117,15 +85,7 @@ flowchart LR
 
 工作流标识 `FL_ImageBatchToGrid`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Batch To Grid"]
-    A["images · IMAGE<br/>images_per_row · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Batch To Grid · 接线图](art/node-095.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -139,15 +99,7 @@ flowchart LR
 
 工作流标识 `FL_ImageBatchToImageList`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Batch To Image List"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Batch To Image List · 接线图](art/node-096.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -160,15 +112,7 @@ flowchart LR
 
 工作流标识 `FL_ImageBlank`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Blank"]
-    A["width · INT<br/>height · INT<br/>red · INT<br/>green · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Blank · 接线图](art/node-097.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -185,15 +129,7 @@ flowchart LR
 
 工作流标识 `FL_ImageCrop`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Crop"]
-    A["image · IMAGE<br/>crop_direction · COMBO<br/>crop_amount · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Crop · 接线图](art/node-098.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -208,15 +144,7 @@ flowchart LR
 
 工作流标识 `FL_ImageListToImageBatch`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image List To Image Batch"]
-    A["images · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image List To Image Batch · 接线图](art/node-099.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -229,15 +157,7 @@ flowchart LR
 
 工作流标识 `FL_ImageNotes`　·　菜单 `🏵️Fill Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["FL Image Notes"]
-    A["images · IMAGE<br/>text · STRING<br/>bar_height · INT<br/>text_size · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Notes · 接线图](art/node-100.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

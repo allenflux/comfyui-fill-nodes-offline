@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-12.md)　·　[下一页](ports-14.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `FL_KsamplerBasic`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler Basic"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>seed · INT<br/>另有 5 项"] -->|必填| N
-    B["latent_image · LATENT<br/>vae · VAE<br/>image · IMAGE"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler Basic · 接线图](art/node-121.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -60,17 +50,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerPlus`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler Plus"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>seed · INT<br/>另有 11 项"] -->|必填| N
-    B["latent_image · LATENT<br/>vae · VAE<br/>image · IMAGE"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler Plus · 接线图](art/node-122.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,17 +85,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerPlusV2`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler Plus V2"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>seed · INT<br/>另有 13 项"] -->|必填| N
-    B["latent_image · LATENT<br/>vae · VAE<br/>image · IMAGE"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler Plus V2 · 接线图](art/node-123.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -153,15 +123,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerSEG`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler SEG"]
-    A["model · MODEL<br/>regions · SEG_REGIONS<br/>latent_image · LATENT<br/>positive · CONDITIONING<br/>另有 8 项"] -->|必填| N
-    N -->|输出| Z["latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler SEG · 接线图](art/node-124.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -185,15 +147,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerSEGAdvanced`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler SEG Advanced"]
-    A["model · MODEL<br/>regions · SEG_REGIONS<br/>latent_image · LATENT<br/>positive · CONDITIONING<br/>另有 11 项"] -->|必填| N
-    N -->|输出| Z["latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler SEG Advanced · 接线图](art/node-125.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -220,17 +174,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerSEG_Captioner`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler SEG Captioner"]
-    A["regions · SEG_REGIONS<br/>source_image · IMAGE<br/>api_key · STRING<br/>model · COMBO<br/>另有 8 项"] -->|必填| N
-    B["custom_model · STRING"] -->|可选| N
-    N -->|输出| Z["regions · SEG_REGIONS<br/>preview_image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler SEG Captioner · 接线图](art/node-126.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -256,15 +200,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerSEG_Encoder`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler SEG Encoder"]
-    A["regions · SEG_REGIONS<br/>clip · CLIP<br/>default_positive · STRING<br/>default_negative · STRING"] -->|必填| N
-    N -->|输出| Z["regions · SEG_REGIONS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler SEG Encoder · 接线图](art/node-127.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -280,17 +216,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerSEG_Regions`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler SEG Regions"]
-    A["num_regions · INT<br/>relaxation_iterations · INT<br/>region_overlap_factor · FLOAT<br/>edge_softness · FLOAT<br/>另有 6 项"] -->|必填| N
-    B["image · IMAGE<br/>latent · LATENT<br/>safe_zone_mask · MASK<br/>margin_mode · COMBO<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["regions · SEG_REGIONS<br/>preview_image · IMAGE<br/>effective_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler SEG Regions · 接线图](art/node-128.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -321,17 +247,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerSettings`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler Settings"]
-    A["Aspect_Ratio · COMBO<br/>rotation · COMBO"] -->|必填| N
-    B["batch · INT<br/>Pass_1_steps · INT<br/>Pass_2_steps · INT<br/>Pass_1_CFG · FLOAT<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["WIDTH · INT<br/>HEIGHT · INT<br/>BATCH_SIZE · INT<br/>Pass_1_steps · INT<br/>另有 7 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler Settings · 接线图](art/node-129.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -364,17 +280,7 @@ flowchart LR
 
 工作流标识 `FL_KsamplerSigma`　·　菜单 `🏵️Fill Nodes/Ksamplers`
 
-```mermaid
-flowchart LR
-    N["FL KSampler Sigma"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>seed · INT<br/>另有 7 项"] -->|必填| N
-    B["latent_image · LATENT<br/>vae · VAE<br/>image · IMAGE"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL KSampler Sigma · 接线图](art/node-130.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

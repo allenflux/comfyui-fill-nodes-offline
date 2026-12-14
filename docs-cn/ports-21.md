@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-20.md)　·　[下一页](ports-22.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_VoxelNormalRelief`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Voxel Normal Relief"]
-    A["normals · IMAGE<br/>depth · IMAGE<br/>cube_size · INT<br/>relief · FLOAT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["voxel_normals · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Voxel Normal Relief · 接线图](art/node-201.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,15 +41,7 @@ flowchart LR
 
 工作流标识 `FL_ScanAnalysisCollect`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL_ScanAnalysisCollect"]
-    A["analysis · FL_SCAN_ANALYSIS"] -->|必填| N
-    N -->|输出| Z["FL_SCAN_ANALYSIS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL_ScanAnalysisCollect · 接线图](art/node-202.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -70,17 +54,7 @@ flowchart LR
 
 工作流标识 `FL_ScanVideoShots`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL_ScanVideoShots"]
-    A["images · IMAGE"] -->|必填| N
-    B["prompt_schedule · FL_PROMPT_SCHEDULE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL_ScanVideoShots · 接线图](art/node-203.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -94,15 +68,7 @@ flowchart LR
 
 工作流标识 `FL_FILM`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL FILM Frame Interpolation"]
-    A["images · IMAGE<br/>multiplier · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL FILM Frame Interpolation · 接线图](art/node-204.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -116,15 +82,7 @@ flowchart LR
 
 工作流标识 `FL_LoadVideo`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL Load Video"]
-    A["video · COMBO<br/>load_settings · STRING"] -->|必填| N
-    N -->|输出| Z["images · IMAGE<br/>audio · AUDIO<br/>video · VIDEO<br/>fps · FLOAT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Load Video · 接线图](art/node-205.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -142,15 +100,7 @@ flowchart LR
 
 工作流标识 `FL_ProResVideo`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL ProRes Video"]
-    A["images · IMAGE<br/>fps · FLOAT<br/>filename · STRING<br/>save_directory · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL ProRes Video · 接线图](art/node-206.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +118,7 @@ flowchart LR
 
 工作流标识 `FL_RIFE`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL RIFE Frame Interpolation"]
-    A["images · IMAGE<br/>ckpt_name · COMBO<br/>multiplier · INT<br/>ensemble · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL RIFE Frame Interpolation · 接线图](art/node-207.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -192,15 +134,7 @@ flowchart LR
 
 工作流标识 `FL_VideoBatchSplitter`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL Video Batch Splitter"]
-    A["images · IMAGE<br/>frames_per_batch · INT<br/>output_count · INT"] -->|必填| N
-    N -->|输出| Z["batch_1 · IMAGE<br/>batch_2 · IMAGE<br/>batch_3 · IMAGE<br/>batch_4 · IMAGE<br/>另有 16 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video Batch Splitter · 接线图](art/node-208.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -234,15 +168,7 @@ flowchart LR
 
 工作流标识 `FL_VideoCadence`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL Video Cadence"]
-    A["images · IMAGE<br/>fps · INT<br/>threshold · FLOAT<br/>min_scene_length · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["scene_lengths_str · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video Cadence · 接线图](art/node-209.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -261,15 +187,7 @@ flowchart LR
 
 工作流标识 `FL_VideoCadenceCompile`　·　菜单 `🏵️Fill Nodes/Video`
 
-```mermaid
-flowchart LR
-    N["FL Video Cadence Compile"]
-    A["cadence_list_str · STRING<br/>video_directory · STRING<br/>use_gpu_acceleration · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["image_batch · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Video Cadence Compile · 接线图](art/node-210.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

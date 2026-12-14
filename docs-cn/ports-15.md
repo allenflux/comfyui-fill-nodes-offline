@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-14.md)　·　[下一页](ports-16.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_PDFImageExtractor`　·　菜单 `🏵️Fill Nodes/PDF`
 
-```mermaid
-flowchart LR
-    N["FL PDF Image Extractor"]
-    A["pdf · PDF<br/>min_width · INT<br/>min_height · INT"] -->|必填| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL PDF Image Extractor · 接线图](art/node-141.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,15 +38,7 @@ flowchart LR
 
 工作流标识 `FL_PDFLoader`　·　菜单 `🏵️Fill Nodes/PDF`
 
-```mermaid
-flowchart LR
-    N["FL PDF Loader"]
-    A["pdf_path · STRING"] -->|必填| N
-    N -->|输出| Z["PDF"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL PDF Loader · 接线图](art/node-142.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `FL_PDFMerger`　·　菜单 `🏵️Fill Nodes/PDF`
 
-```mermaid
-flowchart LR
-    N["FL PDF Merger"]
-    A["pdf1 · PDF<br/>pdf2 · PDF"] -->|必填| N
-    N -->|输出| Z["PDF"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL PDF Merger · 接线图](art/node-143.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,15 +65,7 @@ flowchart LR
 
 工作流标识 `FL_PDFSaver`　·　菜单 `🏵️Fill Nodes/PDF`
 
-```mermaid
-flowchart LR
-    N["FL PDF Saver"]
-    A["pdf · PDF<br/>output_directory · STRING<br/>filename · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL PDF Saver · 接线图](art/node-144.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -114,15 +82,7 @@ flowchart LR
 
 工作流标识 `FL_PDFTextExtractor`　·　菜单 `🏵️Fill Nodes/PDF`
 
-```mermaid
-flowchart LR
-    N["FL PDF Text Extractor"]
-    A["pdf · PDF"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL PDF Text Extractor · 接线图](art/node-145.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -135,15 +95,7 @@ flowchart LR
 
 工作流标识 `FL_PDFToImages`　·　菜单 `🏵️Fill Nodes/PDF`
 
-```mermaid
-flowchart LR
-    N["FL PDF To Images"]
-    A["pdf · PDF<br/>dpi · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL PDF To Images · 接线图](art/node-146.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,15 +109,7 @@ flowchart LR
 
 工作流标识 `FL_TextToPDF`　·　菜单 `🏵️Fill Nodes/PDF`
 
-```mermaid
-flowchart LR
-    N["FL Text To PDF"]
-    A["text · STRING<br/>page_size · COMBO<br/>font_size · INT<br/>margin · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["PDF"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Text To PDF · 接线图](art/node-147.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +126,7 @@ flowchart LR
 
 工作流标识 `FL_GenerateText`　·　菜单 `🏵️Fill Nodes/Prompting`
 
-```mermaid
-flowchart LR
-    N["FL Generate Text"]
-    A["clip · CLIP<br/>system_prompt · STRING<br/>prompt · STRING<br/>max_length · INT<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["generated_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Generate Text · 接线图](art/node-148.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -217,17 +153,7 @@ flowchart LR
 
 工作流标识 `FL_MadLibGenerator`　·　菜单 `🏵️Fill Nodes/Prompting`
 
-```mermaid
-flowchart LR
-    N["FL MadLib Generator"]
-    A["template · STRING<br/>delimiter_1 · STRING<br/>delimiter_2 · STRING<br/>delimiter_3 · STRING<br/>另有 7 项"] -->|必填| N
-    B["seed · INT"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL MadLib Generator · 接线图](art/node-149.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -251,15 +177,7 @@ flowchart LR
 
 工作流标识 `FL_PromptBasic`　·　菜单 `🏵️Fill Nodes/Prompting`
 
-```mermaid
-flowchart LR
-    N["FL Prompt Basic"]
-    A["prepend · STRING<br/>prompt · STRING<br/>append · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Prompt Basic · 接线图](art/node-150.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

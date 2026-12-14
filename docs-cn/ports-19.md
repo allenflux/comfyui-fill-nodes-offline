@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-18.md)　·　[下一页](ports-20.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_Dither`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Dither"]
-    A["images · IMAGE<br/>dither_method · COMBO<br/>num_colors · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Dither · 接线图](art/node-181.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,17 +36,7 @@ flowchart LR
 
 工作流标识 `FL_Glitch`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Glitch"]
-    A["images · IMAGE"] -->|必填| N
-    B["envelope · FL_AUDIO_ENVELOPE<br/>blend_intensity · FLOAT<br/>invert · BOOLEAN<br/>mask · IMAGE<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Glitch · 接线图](art/node-182.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,17 +56,7 @@ flowchart LR
 
 工作流标识 `FL_HalftonePattern`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Halftone"]
-    A["images · IMAGE"] -->|必填| N
-    B["dot_size · INT<br/>dot_spacing · INT"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Halftone · 接线图](art/node-183.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -99,17 +71,7 @@ flowchart LR
 
 工作流标识 `FL_HexagonalPattern`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Hexagonal Pattern"]
-    A["images · IMAGE"] -->|必填| N
-    B["hexagon_size · INT<br/>shadow_offset · INT<br/>shadow_color · STRING<br/>background_color · STRING<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Hexagonal Pattern · 接线图](art/node-184.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -128,15 +90,7 @@ flowchart LR
 
 工作流标识 `FL_ImageCollage`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Image Collage"]
-    A["base_image · IMAGE<br/>tile_image · IMAGE<br/>tile_size · INT<br/>spacing · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Collage · 接线图](art/node-185.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -152,17 +106,7 @@ flowchart LR
 
 工作流标识 `FL_ImagePixelator`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Image Pixelator"]
-    A["image · IMAGE"] -->|必填| N
-    B["envelope · FL_AUDIO_ENVELOPE<br/>blend_intensity · FLOAT<br/>invert · BOOLEAN<br/>mask · IMAGE<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Pixelator · 接线图](art/node-186.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,17 +126,7 @@ flowchart LR
 
 工作流标识 `FL_InfiniteZoom`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Infinite Zoom"]
-    A["images · IMAGE"] -->|必填| N
-    B["envelope · FL_AUDIO_ENVELOPE<br/>blend_intensity · FLOAT<br/>invert · BOOLEAN<br/>mask · IMAGE<br/>另有 6 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Infinite Zoom · 接线图](art/node-187.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -215,15 +149,7 @@ flowchart LR
 
 工作流标识 `FL_InteractiveScanFX`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Interactive Scan FX"]
-    A["images · IMAGE<br/>analysis · COMFY_AUTOGROW_V3<br/>kick_envelope · FL_AUDIO_ENVELOPE<br/>snare_envelope · FL_AUDIO_ENVELOPE<br/>另有 10 项"] -->|必填| N
-    N -->|输出| Z["final · IMAGE<br/>projected_surface · IMAGE<br/>reveal_mask · MASK<br/>report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Interactive Scan FX · 接线图](art/node-188.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -254,17 +180,7 @@ flowchart LR
 
 工作流标识 `FL_PaperDrawn`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Paper Drawn"]
-    A["image · IMAGE"] -->|必填| N
-    B["envelope · FL_AUDIO_ENVELOPE<br/>blend_intensity · FLOAT<br/>invert · BOOLEAN<br/>mask · IMAGE<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Paper Drawn · 接线图](art/node-189.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -286,17 +202,7 @@ flowchart LR
 
 工作流标识 `FL_PixelArtShader`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Pixel Art"]
-    A["images · IMAGE"] -->|必填| N
-    B["envelope · FL_AUDIO_ENVELOPE<br/>blend_intensity · FLOAT<br/>invert · BOOLEAN<br/>mask · IMAGE<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Pixel Art · 接线图](art/node-190.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

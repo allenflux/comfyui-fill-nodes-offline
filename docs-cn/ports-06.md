@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `FL_Audio_Reactive_Scale`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Reactive Scale"]
-    A["frames · IMAGE<br/>envelope · FL_AUDIO_ENVELOPE"] -->|必填| N
-    B["mask · IMAGE<br/>base_scale · FLOAT<br/>scale_intensity · FLOAT<br/>interpolation · COMBO<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Reactive Scale · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -50,17 +40,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Reactive_Speed`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Reactive Speed"]
-    A["frames · IMAGE<br/>envelope · FL_AUDIO_ENVELOPE"] -->|必填| N
-    B["mask · IMAGE<br/>base_speed · FLOAT<br/>speed_intensity · FLOAT<br/>interpolation · COMBO<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Reactive Speed · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -79,17 +59,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Segment_Extractor`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Segment Extractor"]
-    A["audio · AUDIO<br/>beat_positions · STRING<br/>start_beat · INT<br/>beat_count · INT"] -->|必填| N
-    B["fps · INT<br/>start_frame · INT"] -->|可选| N
-    N -->|输出| Z["audio_segment · AUDIO<br/>frame_count · INT<br/>end_frame · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Segment Extractor · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,17 +79,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Separation`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Separation"]
-    A["audio · AUDIO"] -->|必填| N
-    B["chunk_length · FLOAT<br/>chunk_overlap · FLOAT<br/>chunk_fade_shape · COMBO"] -->|可选| N
-    N -->|输出| Z["bass · AUDIO<br/>drums · AUDIO<br/>other · AUDIO<br/>vocals · AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Separation · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,15 +98,7 @@ flowchart LR
 
 工作流标识 `FL_Audio_Shot_Iterator`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Audio Shot Iterator"]
-    A["sequence_json · STRING<br/>shot_index · INT"] -->|必填| N
-    N -->|输出| Z["frame_count · INT<br/>start_frame · INT<br/>end_frame · INT<br/>start_beat · INT<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Audio Shot Iterator · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +120,7 @@ flowchart LR
 
 工作流标识 `FL_Prompt_Reference_Library`　·　菜单 `🏵️Fill Nodes/Audio`
 
-```mermaid
-flowchart LR
-    N["FL Prompt Reference Library"]
-    A["prompt_schedule · FL_PROMPT_SCHEDULE"] -->|必填| N
-    N -->|输出| Z["reference_library · FL_PROMPT_REFERENCES"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Prompt Reference Library · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -189,17 +133,7 @@ flowchart LR
 
 工作流标识 `FL_CaptionSaver_V2`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Caption Saver V2"]
-    A["input_type · COMBO<br/>caption_input_type · COMBO<br/>folder_name · STRING<br/>overwrite · BOOLEAN<br/>另有 1 项"] -->|必填| N
-    B["images · IMAGE<br/>mask_image · IMAGE<br/>input_directory · STRING<br/>single_caption · STRING<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Caption Saver V2 · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -223,15 +157,7 @@ flowchart LR
 
 工作流标识 `FL_CaptionToCSV`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Caption To CSV"]
-    A["image_directory · STRING"] -->|必填| N
-    N -->|输出| Z["CSV"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Caption To CSV · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -246,17 +172,7 @@ flowchart LR
 
 工作流标识 `FL_CSVExtractor`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL CSV Extractor"]
-    A["csv_data · CSV<br/>seed · INT<br/>column_index · INT"] -->|必填| N
-    B["skip_header · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["extracted_text · STRING<br/>selected_row · INT<br/>full_row_data · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL CSV Extractor · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -274,15 +190,7 @@ flowchart LR
 
 工作流标识 `FL_ImageCaptionLayout`　·　菜单 `🏵️Fill Nodes/Captioning`
 
-```mermaid
-flowchart LR
-    N["FL Image Caption Layout"]
-    A["image_directory · STRING<br/>images_per_row · INT<br/>image_size · INT<br/>caption_height · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Image Caption Layout · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

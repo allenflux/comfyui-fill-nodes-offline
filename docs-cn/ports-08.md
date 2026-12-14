@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-07.md)　·　[下一页](ports-09.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FL_ZipSave`　·　菜单 `🏵️Fill Nodes/File Operations`
 
-```mermaid
-flowchart LR
-    N["FL_ZipSave"]
-    A["input_directory · STRING<br/>output_directory · STRING<br/>zip_filename · STRING"] -->|必填| N
-    N -->|输出| Z["zip_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL_ZipSave · 接线图](art/node-071.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,17 +38,7 @@ flowchart LR
 
 工作流标识 `FL_Dalle3`　·　菜单 `🏵️Fill Nodes/GPT`
 
-```mermaid
-flowchart LR
-    N["FL Dalle 3"]
-    A["resolution · COMBO<br/>dummy_seed · INT<br/>prompt · STRING<br/>quality · COMBO<br/>另有 3 项"] -->|必填| N
-    B["auto_save · BOOLEAN<br/>auto_save_dir · STRING"] -->|可选| N
-    N -->|输出| Z["IMAGES · IMAGE<br/>WIDTH · INT<br/>HEIGHT · INT<br/>REVISED_PROMPTS · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Dalle 3 · 接线图](art/node-072.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -82,17 +64,7 @@ flowchart LR
 
 工作流标识 `FL_GPT_Vision`　·　菜单 `🏵️Fill Nodes/GPT`
 
-```mermaid
-flowchart LR
-    N["FL GPT Captions"]
-    A["model · COMBO<br/>system_prompt · STRING<br/>request_prompt · STRING<br/>output_directory · STRING<br/>另有 5 项"] -->|必填| N
-    B["images · IMAGE<br/>input_directory · STRING<br/>custom_model · STRING"] -->|可选| N
-    N -->|输出| Z["message · STRING<br/>output_directory · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL GPT Captions · 接线图](art/node-073.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -117,17 +89,7 @@ flowchart LR
 
 工作流标识 `FL_GPT_Image1`　·　菜单 `🏵️Fill Nodes/GPT`
 
-```mermaid
-flowchart LR
-    N["FL GPT Image-1"]
-    A["prompt · STRING<br/>api_key · STRING<br/>batch_size · INT<br/>size · COMBO<br/>另有 3 项"] -->|必填| N
-    B["output_compression · INT<br/>moderation · COMBO<br/>seed · INT<br/>image · IMAGE<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>API Response · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL GPT Image-1 · 接线图](art/node-074.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -152,17 +114,7 @@ flowchart LR
 
 工作流标识 `FL_GPT_Image1_ADV`　·　菜单 `🏵️Fill Nodes/GPT`
 
-```mermaid
-flowchart LR
-    N["FL GPT Image1 ADV"]
-    A["inputcount · INT<br/>api_key · STRING<br/>size_setting · COMBO<br/>quality_setting · COMBO<br/>另有 3 项"] -->|必填| N
-    B["image_1 · IMAGE<br/>seed_setting · INT"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>API_responses · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL GPT Image1 ADV · 接线图](art/node-075.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -184,17 +136,7 @@ flowchart LR
 
 工作流标识 `FL_GPT_Text`　·　菜单 `🏵️Fill Nodes/GPT`
 
-```mermaid
-flowchart LR
-    N["FL GPT Text"]
-    A["api_key · STRING<br/>model · COMBO<br/>system_prompt · STRING<br/>user_prompt · STRING<br/>另有 5 项"] -->|必填| N
-    B["save_to_file · BOOLEAN<br/>output_directory · STRING<br/>filename · STRING<br/>custom_model · STRING"] -->|可选| N
-    N -->|输出| Z["response · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL GPT Text · 接线图](art/node-076.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -219,17 +161,7 @@ flowchart LR
 
 工作流标识 `FL_SimpleGPTVision`　·　菜单 `🏵️Fill Nodes/GPT`
 
-```mermaid
-flowchart LR
-    N["FL Simple GPT Vision"]
-    A["image · IMAGE<br/>model · COMBO<br/>system_prompt · STRING<br/>request_prompt · STRING<br/>另有 3 项"] -->|必填| N
-    B["custom_model · STRING"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Simple GPT Vision · 接线图](art/node-077.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -249,17 +181,7 @@ flowchart LR
 
 工作流标识 `FL_GoogleCloudStorage`　·　菜单 `🏵️Fill Nodes/Google Drive`
 
-```mermaid
-flowchart LR
-    N["FL Google Cloud Storage Uploader"]
-    A["images · IMAGE<br/>bucket_name · STRING<br/>folder_path · STRING<br/>file_prefix · STRING<br/>另有 8 项"] -->|必填| N
-    B["metadata · STRING"] -->|可选| N
-    N -->|输出| Z["status · STRING<br/>urls · STRING<br/>error_message · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Google Cloud Storage Uploader · 接线图](art/node-078.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -286,15 +208,7 @@ flowchart LR
 
 工作流标识 `FL_GoogleDriveDownloader`　·　菜单 `🏵️Fill Nodes/Google Drive`
 
-```mermaid
-flowchart LR
-    N["FL Google Drive Downloader"]
-    A["google_drive_link · STRING<br/>output_folder_name · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Google Drive Downloader · 接线图](art/node-079.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -310,15 +224,7 @@ flowchart LR
 
 工作流标识 `FL_GoogleDriveImageDownloader`　·　菜单 `🏵️Fill Nodes/Google Drive`
 
-```mermaid
-flowchart LR
-    N["FL Google Drive Image Downloader"]
-    A["google_drive_link · STRING<br/>use_cache · BOOLEAN<br/>show_preview · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Google Drive Image Downloader · 接线图](art/node-080.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

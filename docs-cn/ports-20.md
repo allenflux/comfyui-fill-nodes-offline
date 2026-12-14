@@ -1,4 +1,4 @@
-# ComfyUI\_Fill-Nodes · 接线图册
+# Fill Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-19.md)　·　[下一页](ports-21.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `FL_PixelSort`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL PixelSort"]
-    A["images · IMAGE"] -->|必填| N
-    B["direction · COMBO<br/>threshold · FLOAT<br/>smoothing · FLOAT<br/>rotation · INT"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL PixelSort · 接线图](art/node-191.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,17 +38,7 @@ flowchart LR
 
 工作流标识 `FL_RetroEffect`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Retro Effect"]
-    A["images · IMAGE"] -->|必填| N
-    B["color_offset · FLOAT<br/>scanline_strength · FLOAT<br/>vignette_strength · FLOAT<br/>noise_strength · FLOAT"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Retro Effect · 接线图](art/node-192.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,17 +55,7 @@ flowchart LR
 
 工作流标识 `FL_Ripple`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Ripple"]
-    A["images · IMAGE"] -->|必填| N
-    B["envelope · FL_AUDIO_ENVELOPE<br/>blend_intensity · FLOAT<br/>invert · BOOLEAN<br/>mask · IMAGE<br/>另有 6 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Ripple · 接线图](art/node-193.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -108,17 +78,7 @@ flowchart LR
 
 工作流标识 `FL_ScanAnalysis`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Scan Analysis"]
-    A["depth · IMAGE<br/>normals · IMAGE"] -->|必填| N
-    B["subject_masks · MASK<br/>detections · FL_SCAN_TRACKS<br/>pose_keypoints · POSE_KEYPOINT"] -->|可选| N
-    N -->|输出| Z["analysis · FL_SCAN_ANALYSIS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Scan Analysis · 接线图](art/node-194.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -135,17 +95,7 @@ flowchart LR
 
 工作流标识 `FL_ScanAudioEdit`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Scan Audio Edit"]
-    A["images · IMAGE<br/>scan_images · IMAGE<br/>normal_images · IMAGE<br/>kick_envelope · FL_AUDIO_ENVELOPE<br/>另有 12 项"] -->|必填| N
-    B["timing_mode · COMBO"] -->|可选| N
-    N -->|输出| Z["final · IMAGE<br/>edited_original · IMAGE<br/>reveal_mask · MASK<br/>edit_report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Scan Audio Edit · 接线图](art/node-195.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,17 +127,7 @@ flowchart LR
 
 工作流标识 `FL_ScanVideoDetections`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Scan Video Detections"]
-    A["images · IMAGE<br/>person_detector · SEGM_DETECTOR<br/>threshold · FLOAT"] -->|必填| N
-    B["face_detector · BBOX_DETECTOR<br/>hand_detector · BBOX_DETECTOR"] -->|可选| N
-    N -->|输出| Z["subject_masks · MASK<br/>detections · FL_SCAN_TRACKS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Scan Video Detections · 接线图](art/node-196.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -205,15 +145,7 @@ flowchart LR
 
 工作流标识 `FL_ScanVideoSection`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Scan Video Section"]
-    A["images · IMAGE<br/>sections · INT<br/>section_index · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Scan Video Section · 接线图](art/node-197.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -228,17 +160,7 @@ flowchart LR
 
 工作流标识 `FL_Shadertoy`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Shadertoy"]
-    A["width · INT<br/>height · INT<br/>frame_count · INT<br/>fps · INT<br/>另有 1 项"] -->|必填| N
-    B["channel_0 · IMAGE<br/>channel_1 · IMAGE<br/>channel_2 · IMAGE<br/>channel_3 · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Shadertoy · 接线图](art/node-198.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -259,17 +181,7 @@ flowchart LR
 
 工作流标识 `FL_StreetScanComposite`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Street Scan Composite"]
-    A["images · IMAGE<br/>depth · IMAGE<br/>normals · IMAGE<br/>subject_masks · MASK<br/>另有 10 项"] -->|必填| N
-    B["pose_keypoints · POSE_KEYPOINT<br/>pose_opacity · FLOAT<br/>edge_style · COMBO"] -->|可选| N
-    N -->|输出| Z["composite · IMAGE<br/>scene_matte · MASK<br/>projected_normals · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Street Scan Composite · 接线图](art/node-199.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -300,15 +212,7 @@ flowchart LR
 
 工作流标识 `FL_TextOverlayNode`　·　菜单 `🏵️Fill Nodes/VFX`
 
-```mermaid
-flowchart LR
-    N["FL Text Overlay"]
-    A["image · IMAGE<br/>text · STRING<br/>font · COMBO<br/>font_size · INT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FL Text Overlay · 接线图](art/node-200.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
